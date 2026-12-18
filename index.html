@@ -1,236 +1,355 @@
 <!doctype html>
-<html lang="es">
+<html lang="es-CO">
   <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Código Naranja | Soluciones digitales para negocios</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Código Naranja | Productos digitales desde Medellín</title>
     <meta
       name="description"
-      content="Código Naranja crea soluciones digitales personalizadas en consultoría informática, desarrollo web y aplicaciones móviles, y analítica de datos desde Medellín, Colombia."
-    >
-    <meta name="theme-color" content="#ff503a">
-    <meta property="og:title" content="Código Naranja">
+      content="Somos Código Naranja, un estudio de productos digitales en Medellín. Conocé nuestra app de pedidos B2B y B2C y explorá nuestras colaboraciones."
+    />
+    <meta name="theme-color" content="#ff572e" />
+    <meta property="og:title" content="Código Naranja · Menos carreta. Más código." />
     <meta
       property="og:description"
-      content="Impulsamos negocios con consultoría, desarrollo y analítica de datos."
-    >
-    <meta property="og:type" content="website">
-    <meta property="og:image" content="assets/header-city.jpg">
-    <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
-    <link rel="preload" href="assets/header-city.jpg" as="image">
-    <link rel="preload" href="assets/logo.svg" as="image">
-    <noscript>
-      <style>
-        body.is-loading { overflow: auto; }
-        .loader-screen { display: none; }
-      </style>
-    </noscript>
-    <link rel="stylesheet" href="styles.css?v=20260529-loader">
+      content="Hacemos productos digitales propios desde Medellín, Colombia."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.codigonaranja.co/" />
+    <meta property="og:image" content="https://www.codigonaranja.co/assets/mascota.jpg" />
+    <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/anton.woff2" />
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/bricolage.woff2" />
+    <link rel="stylesheet" href="styles.css?v=estampa" />
+    <script type="module" src="script.js?v=estampa"></script>
   </head>
-  <body class="is-loading">
-    <div class="loader-screen" data-loader-screen aria-hidden="true">
-      <div class="loader-top-bar" aria-hidden="true"></div>
-      <div class="loader-bottom-bar" aria-hidden="true"></div>
-      <div class="loader-center">
-        <img class="loader-logo" src="assets/logo.svg" alt="" width="470" height="190">
-      </div>
-    </div>
-
-    <a class="skip-link" href="#contenido">Saltar al contenido</a>
-
-    <header class="site-header" data-header>
-      <nav class="nav container" aria-label="Navegación principal">
-        <a class="brand" href="#inicio" aria-label="Código Naranja, inicio">
-          <img src="assets/logo.svg" alt="Código Naranja" width="148" height="60">
-        </a>
-
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-menu">
-          <span></span>
-          <span></span>
-          <span></span>
-          <span class="sr-only">Abrir menú</span>
+  <body>
+    <a class="skip" href="#contenido">Saltar al contenido</a>
+    <header>
+      <a class="brand" href="#inicio" aria-label="Código Naranja, inicio"
+        ><img src="assets/logo.svg" width="425" height="204" alt="Código Naranja"
+      /></a>
+      <div class="soundbar">
+        <button id="sound" aria-label="Sonido de portada" aria-pressed="false">
+          <svg
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.1"
+            stroke-linejoin="round"
+            stroke-linecap="round"
+          >
+            <path d="M2 9h4l6-5v16l-6-5H2Z" />
+            <path class="mute" d="M16 9l6 6m0-6-6 6" />
+            <path class="on" d="M16 8q4 4 0 8m3-11q7 7 0 14" /></svg
+          ><span>Sonido</span></button
+        ><button
+          id="replay"
+          title="Repetir animación de esta sección (R)"
+          aria-label="Repetir animación de esta sección"
+        >
+          <svg
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.3"
+          >
+            <path d="M3 11a9 9 0 1 1 2 7M3 3v8h8" /></svg
+          ><span>Repetir</span>
         </button>
-
-        <div class="nav-links" id="main-menu" data-menu>
-          <a href="#como">Cómo lo hacemos</a>
-          <a href="#servicios">Servicios</a>
-          <a href="#trabajo">Trabajo</a>
-          <a href="#contacto">Contacto</a>
-        </div>
-
-        <a class="nav-cta" href="https://wa.me/573136160936?text=Hola%2C%20quiero%20hablar%20sobre%20un%20proyecto%20digital%20con%20C%C3%B3digo%20Naranja." target="_blank" rel="noopener">
-          Hablemos
-        </a>
+      </div>
+      <nav id="nav" aria-label="Secciones">
+        <a href="#producto">Producto</a><a href="#estudio">Estudio</a><a href="#archivo">Archivo</a>
       </nav>
+      <a class="contact" href="#contacto">Hablemos <span class="arr">↘</span></a>
+      <button class="menu" aria-label="Menú" aria-expanded="false" aria-controls="nav">Menú</button>
     </header>
-
     <main id="contenido">
-      <section class="hero" id="inicio" aria-label="Código Naranja">
-        <img class="hero-bg" src="assets/header-city.jpg" alt="" width="1923" height="660" aria-hidden="true">
-        <div class="container hero-inner">
-          <div class="hero-copy">
-            <p class="eyebrow">Medellín, Colombia · Soluciones digitales</p>
-            <h1>Impulsa tu negocio hacia el futuro digital.</h1>
-            <p class="hero-lead">
-              Diseñamos, desarrollamos y acompañamos soluciones tecnológicas claras para empresas que necesitan decidir mejor, operar más rápido y crecer con herramientas a la medida.
+      <section id="inicio">
+        <div class="hero">
+          <div>
+            <h1 aria-label="Menos carreta. Más código.">
+              <b>MENOS</b><b>CARRETA.</b><b>MÁS CÓDIGO.</b>
+            </h1>
+          </div>
+          <div class="player">
+            <svg aria-hidden="true" class="popart" viewBox="0 0 520 520">
+              <polygon
+                points="505,260 441,292 490,344 419,352 448,417 378,401 383,472 323,433 303,501 260,444 217,501 197,433 138,472 142,401 72,417 101,352 30,344 79,292 15,260 79,228 30,176 101,168 72,103 142,119 137,48 197,87 217,19 260,76 303,19 323,87 382,48 378,119 448,103 419,168 490,176 441,228"
+                fill="var(--bone)"
+                stroke="#171710"
+                stroke-width="3"
+              /></svg
+            ><img
+              class="runner print"
+              width="1254"
+              height="1254"
+              src="assets/mascota.jpg"
+              alt="La naranja de la casa corre con un ratón de computador bajo el brazo."
+            />
+          </div>
+        </div>
+        <div class="end">
+          <p>Hacemos productos digitales propios.<br />Desde Medellín, Colombia.</p>
+          <a href="#producto">Conocé nuestro producto <span class="arr">↘</span></a>
+        </div>
+      </section>
+      <section id="producto">
+        <div class="head">
+          <span class="kicker">Producto propio</span><span class="status">En desarrollo</span>
+        </div>
+        <div class="grid">
+          <div>
+            <h2>Pedidos<br /><span>B2B / B2C</span></h2>
+            <p class="copy">
+              Tus clientes hacen el pedido en la app. Vos lo organizás desde el panel y tu equipo lo
+              entrega.
             </p>
-            <div class="hero-actions">
-              <a class="btn btn-primary" href="https://wa.me/573136160936?text=Hola%2C%20quiero%20hablar%20sobre%20un%20proyecto%20digital%20con%20C%C3%B3digo%20Naranja." target="_blank" rel="noopener">
-                Impulsar mi negocio
-              </a>
-              <a class="btn btn-link" href="#servicios">Ver servicios</a>
+            <div class="choices" role="group" aria-label="Tipo de compra">
+              <button aria-pressed="true">Mayorista · B2B</button
+              ><button aria-pressed="false">Consumidor · B2C</button>
+            </div>
+            <p id="explain" aria-live="polite"></p>
+            <div class="actions">
+              <button class="block" id="test">Probar la demo <span class="arr">→</span></button
+              ><a href="https://panel-b2b.codigonaranja.co/login" target="_blank" rel="noopener"
+                >Entrar al panel <span class="arr">↗</span></a
+              >
+            </div>
+          </div>
+          <div class="stage">
+            <div class="device">
+              <button
+                class="printer"
+                aria-label="Volver a imprimir el pedido de ejemplo"
+                title="Volver a imprimir"
+              >
+                <span>CN</span><i></i><i></i><i></i><b>↻</b>
+              </button>
+              <div class="tray">
+                <div class="slip">
+                  <div class="flex tiny"><span>CÓDIGO NARANJA</span><span>DEMO / 001</span></div>
+                  <h3>EL PEDIDO</h3>
+                  <span id="channel"></span><span class="stamp"></span>
+                  <div id="items"></div>
+                  <div class="flex total">Total <span id="amount"></span></div>
+                  <div class="bars"></div>
+                  <div class="flex tiny"><span>MEDELLÍN, CO</span><span>DATOS DE EJEMPLO</span></div>
+                </div>
+              </div>
             </div>
           </div>
         </div>
       </section>
-
-      <section class="intro section-pad" id="como">
-        <div class="container intro-grid">
+      <div class="breath" aria-hidden="true">
+        <svg viewBox="0 -72 1440 342" fill="none">
+          <path
+            pathLength="1"
+            d="M-20 122C192 217 440 34 647 132C783 196 802 52 709 86C630 114 755 249 782 136C817 -4 622 116 714 165C846 236 931 14 1460 155"
+            stroke="#181812"
+            stroke-width="3"
+            stroke-linecap="round"
+          />
+          <g class="fruit" stroke="#171711" stroke-width="4" fill="#ff572e">
+            <circle r="50" />
+            <circle r="39" fill="#fff1d0" stroke-width="3" />
+            <path d="M4 -5L7 -34Q16 -33 23 -26Z" stroke="none" transform="rotate(0)" />
+            <path d="M4 -5L7 -34Q16 -33 23 -26Z" stroke="none" transform="rotate(45)" />
+            <path d="M4 -5L7 -34Q16 -33 23 -26Z" stroke="none" transform="rotate(90)" />
+            <path d="M4 -5L7 -34Q16 -33 23 -26Z" stroke="none" transform="rotate(135)" />
+            <path d="M4 -5L7 -34Q16 -33 23 -26Z" stroke="none" transform="rotate(180)" />
+            <path d="M4 -5L7 -34Q16 -33 23 -26Z" stroke="none" transform="rotate(225)" />
+            <path d="M4 -5L7 -34Q16 -33 23 -26Z" stroke="none" transform="rotate(270)" />
+            <path d="M4 -5L7 -34Q16 -33 23 -26Z" stroke="none" transform="rotate(315)" />
+          </g>
+        </svg>
+      </div>
+      <section id="estudio">
+        <div class="head"><span class="kicker">El estudio</span><span>Medellín, Colombia</span></div>
+        <div class="grid">
           <div>
-            <p class="eyebrow">Cómo lo hacemos</p>
-            <h2>De la necesidad del negocio a una solución digital usable.</h2>
-          </div>
-          <div class="intro-content">
-            <p>
-              Combinamos consultoría, diseño funcional y desarrollo para que cada proyecto responda a un objetivo concreto. Antes de escribir código, ordenamos prioridades, riesgos, datos y procesos.
+            <h2>Del enredo<br />al código<span>.</span></h2>
+            <p class="copy">
+              ¿Cuántos mensajes hacen falta para repetir el pedido de la semana pasada? De preguntas así
+              salen nuestros productos.
             </p>
-            <div class="process-list" aria-label="Proceso de trabajo">
-              <article>
-                <span>01</span>
-                <h3>Entender</h3>
-                <p>Mapeamos el problema, los usuarios y la operación actual.</p>
-              </article>
-              <article>
-                <span>02</span>
-                <h3>Diseñar</h3>
-                <p>Definimos flujos, alcance y una ruta de entrega viable.</p>
-              </article>
-              <article>
-                <span>03</span>
-                <h3>Construir</h3>
-                <p>Implementamos soluciones simples de mantener y listas para crecer.</p>
-              </article>
+            <div class="steps" data-open="0">
+              <button
+                class="stepTitle"
+                aria-controls="a1"
+                id="q1"
+                aria-disabled="true"
+                aria-expanded="true"
+              >
+                <small>01</small> Encontrar el enredo
+              </button>
+              <div class="answer" role="region" aria-labelledby="q1" id="a1" aria-hidden="false">
+                <p>
+                  Seguimos un pedido desde el primer mensaje hasta la entrega. Cuando alguien tiene que
+                  copiar la misma lista tres veces, ahí hay algo que resolver.
+                </p>
+              </div>
+              <button
+                class="stepTitle"
+                aria-controls="a2"
+                id="q2"
+                aria-disabled="false"
+                aria-expanded="false"
+              >
+                <small>02</small> Probar la idea
+              </button>
+              <div class="answer" role="region" aria-labelledby="q2" id="a2" aria-hidden="true" inert>
+                <p>
+                  Tomamos una tarea concreta, como volver a pedir desde el historial. Probamos cómo
+                  elegir las cantidades, revisar los precios y confirmar la compra.
+                </p>
+              </div>
+              <button
+                class="stepTitle"
+                aria-controls="a3"
+                id="q3"
+                aria-disabled="false"
+                aria-expanded="false"
+              >
+                <small>03</small> Conectar las piezas
+              </button>
+              <div class="answer" role="region" aria-labelledby="q3" id="a3" aria-hidden="true" inert>
+                <p>
+                  El mismo pedido aparece en la app, en el panel de la empresa y en la vista del
+                  repartidor. Cada persona ve lo que necesita para hacer su parte.
+                </p>
+              </div>
             </div>
           </div>
-        </div>
-      </section>
-
-      <section class="services section-pad" id="servicios">
-        <div class="container">
-          <div class="section-heading">
-            <p class="eyebrow">Servicios</p>
-            <h2>Lo necesario para avanzar sin sobrecomplicar.</h2>
-          </div>
-
-          <div class="services-grid">
-            <article class="service-card">
-              <span class="card-mark">01</span>
-              <h3>Consultoría Informática</h3>
-              <p>
-                Acompañamos decisiones tecnológicas, selección de herramientas, arquitectura inicial y mejora de procesos digitales.
-              </p>
-              <a href="https://wa.me/573136160936?text=Hola%2C%20quiero%20una%20consultor%C3%ADa%20inform%C3%A1tica%20con%20C%C3%B3digo%20Naranja." target="_blank" rel="noopener">Necesito consultoría</a>
-            </article>
-
-            <article class="service-card featured">
-              <span class="card-mark">02</span>
-              <h3>Desarrollo Web y Aplicaciones móviles</h3>
-              <p>
-                Creamos sitios, aplicaciones y herramientas internas enfocadas en rendimiento, claridad de uso y mantenimiento.
-              </p>
-              <a href="https://wa.me/573136160936?text=Hola%2C%20quiero%20desarrollar%20una%20web%20o%20app%20con%20C%C3%B3digo%20Naranja." target="_blank" rel="noopener">Quiero mi sitio web</a>
-            </article>
-
-            <article class="service-card">
-              <span class="card-mark">03</span>
-              <h3>Analítica de Datos</h3>
-              <p>
-                Organizamos datos, tableros e indicadores para convertir información dispersa en decisiones accionables.
-              </p>
-              <a href="https://wa.me/573136160936?text=Hola%2C%20quiero%20mejorar%20mi%20anal%C3%ADtica%20de%20datos%20con%20C%C3%B3digo%20Naranja." target="_blank" rel="noopener">Aprovechar mis datos</a>
-            </article>
+          <div class="n">
+            <svg
+              viewBox="0 0 510 486"
+              aria-label="La N de Código Naranja, dibujada en capas"
+              role="img"
+            >
+              <g id="stack"></g>
+            </svg>
           </div>
         </div>
       </section>
-
-      <section class="work section-pad" id="trabajo">
-        <div class="container work-grid">
-          <div class="work-copy">
-            <p class="eyebrow">Trabajo</p>
-            <h2>Proyectos digitales con intención clara.</h2>
-            <p>
-              Cada entrega busca resolver una necesidad real: presentar una marca, ordenar información, activar ventas o facilitar una operación.
-            </p>
+      <section
+        id="archivo"
+        aria-busy="true"
+        aria-label="Archivo de colaboraciones"
+        aria-roledescription="carrusel"
+      >
+        <div class="head">
+          <span class="kicker">Archivo de colaboraciones</span><span id="count"></span>
+        </div>
+        <p class="archiveStatus" role="status">Cargando colaboraciones…</p>
+        <div class="frame" hidden>
+          <img class="cover" alt="" />
+          <div class="shade"></div>
+          <div aria-hidden="true" class="shutters">
+            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
           </div>
-
-          <div class="project-list">
-            <article class="project-card">
-              <div class="project-media">
-                <img src="assets/project-juan-esteban.jpg" alt="Captura del sitio de Juan Esteban Valencia Rey" width="1400" height="557" loading="lazy">
-              </div>
-              <div class="project-body">
-                <p class="project-type">Marca personal · Psicología</p>
-                <h3>Juan Esteban Valencia Rey</h3>
-                <p>Sitio profesional para comunicar servicios de acompañamiento psicológico, presentar su enfoque terapéutico y facilitar el contacto con pacientes.</p>
-                <a href="https://juanestebanvalenciarey.com/" target="_blank" rel="noopener">Ver proyecto</a>
-              </div>
-            </article>
-
-            <article class="project-card">
-              <div class="project-media alt">
-                <img src="assets/project-sabor-qba.jpg" alt="Captura del e-commerce de Sabor QBA" width="1400" height="622" loading="lazy">
-              </div>
-              <div class="project-body">
-                <p class="project-type">E-commerce · Alimentos</p>
-                <h3>Sabor QBA</h3>
-                <p>Tienda digital para una marca de sazonadores naturales, con vitrina de productos, recetas, contenido de marca y ruta clara hacia la compra.</p>
-                <a href="https://saborqba.com/" target="_blank" rel="noopener">Ver proyecto</a>
-              </div>
-            </article>
+          <div class="intro" aria-live="polite">
+            <div id="kind"></div>
+            <h2></h2>
+            <button class="visit">Explorar proyecto <span class="arr">↗</span></button>
           </div>
         </div>
-      </section>
-
-      <section class="contact section-pad" id="contacto">
-        <div class="container contact-panel">
-          <div>
-            <p class="eyebrow">Contacto</p>
-            <h2>Hablemos de la próxima solución digital para tu negocio.</h2>
-          </div>
-          <div class="contact-actions">
-            <a class="btn btn-primary" href="https://wa.me/573136160936?text=Hola%2C%20quiero%20hablar%20sobre%20un%20proyecto%20digital%20con%20C%C3%B3digo%20Naranja." target="_blank" rel="noopener">
-              Escribir por WhatsApp
-            </a>
-            <a class="contact-link" href="mailto:digital@codigonaranja.co">digital@codigonaranja.co</a>
-            <p>Medellín, Colombia</p>
+        <div class="links" hidden>
+          <div class="index"></div>
+          <div class="arrows">
+            <button aria-label="Proyecto anterior">←</button
+            ><button aria-label="Proyecto siguiente">→</button>
           </div>
         </div>
       </section>
     </main>
-
-    <footer class="site-footer">
-      <div class="container footer-inner">
-        <a class="footer-brand" href="#inicio" aria-label="Código Naranja, inicio">
-          <img src="assets/logo.svg" alt="Código Naranja" width="118" height="48">
-        </a>
-        <p>© <span data-year></span> Código Naranja. Impulsando tu futuro digital.</p>
+    <footer id="contacto">
+      <div class="head">
+        <span>Contacto</span><span>Medellín &nbsp; / &nbsp; <time></time></span>
+      </div>
+      <div class="hero">
+        <div>
+          <h2 class="loud">¿QUÉ MÁS?<span>HABLEMOS.</span></h2>
+          <p class="copy">
+            ¿Querés probar la app en tu negocio?<br />Contanos cómo recibís los pedidos hoy.
+          </p>
+          <div class="actions">
+            <a href="mailto:digital@codigonaranja.co"
+              >digital@codigonaranja.co <span class="arr">↗</span></a
+            ><a
+              href="https://wa.me/573136160936?text=Hola%2C%20me%20interesa%20conocer%20la%20app%20de%20pedidos."
+              target="_blank"
+              rel="noopener"
+              >WhatsApp <span class="arr">↗</span></a
+            >
+          </div>
+        </div>
+        <div class="finalart">
+          <svg aria-hidden="true" class="popart" viewBox="0 0 520 520">
+            <polygon
+              points="505,260 441,292 490,344 419,352 448,417 378,401 383,472 323,433 303,501 260,444 217,501 197,433 138,472 142,401 72,417 101,352 30,344 79,292 15,260 79,228 30,176 101,168 72,103 142,119 137,48 197,87 217,19 260,76 303,19 323,87 382,48 378,119 448,103 419,168 490,176 441,228"
+              fill="var(--bone)"
+              stroke="#171710"
+              stroke-width="3"
+            /></svg
+          ><img
+            class="pose print"
+            width="1254"
+            height="1254"
+            src="assets/contacto.jpg"
+            loading="lazy"
+            alt="La naranja de Código Naranja al teléfono."
+          />
+        </div>
+      </div>
+      <div class="end">
+        <span>© <span id="year"></span> Código Naranja SAS</span
+        ><a href="#inicio">Volver arriba <span class="arr">↑</span></a>
       </div>
     </footer>
-
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "Organization",
-        "name": "Código Naranja",
-        "email": "codigonaranjaco@gmail.com",
-        "telephone": "+573136160936",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Medellín",
-          "addressCountry": "CO"
-        }
-      }
-    </script>
-    <script src="script.js?v=20260529-loader"></script>
+    <dialog aria-labelledby="dialogTitle">
+      <div class="top flex">
+        <span id="dialogTitle"></span><button class="close" aria-label="Cerrar">×</button>
+      </div>
+      <div id="demo" class="content">
+        <div class="notice">SIMULACIÓN LOCAL · PRECIOS DE EJEMPLO EN COP</div>
+        <h2 id="demoTitle" aria-live="polite">Armá tu pedido</h2>
+        <div id="cart">
+          <p id="instructions"></p>
+          <div id="quantities"></div>
+        </div>
+        <div id="track" hidden>
+          <p id="note"></p>
+          <ul class="trail">
+            <li>Pedido recibido</li>
+            <li>En preparación</li>
+            <li>En camino</li>
+            <li>Entregado</li>
+          </ul>
+        </div>
+        <div class="total flex">Total <span id="sum" aria-live="polite"></span></div>
+        <button class="block" id="advance"></button>
+        <p class="notice">
+          Esta demo ilustra el recorrido de un pedido. No envía datos, genera cobros ni crea pedidos
+          reales.
+        </p>
+      </div>
+      <div id="project">
+        <img id="caseimg" alt="" />
+        <div class="content">
+          <div class="notice" id="category"></div>
+          <h2 id="caseTitle"></h2>
+          <p id="story"></p>
+          <strong id="scopeLabel">Qué hicimos</strong>
+          <p id="scope"></p>
+          <a class="block" id="live" rel="noopener" target="_blank"
+            >Visitar sitio <span class="arr">↗</span></a
+          ><button class="txt" id="nextProject">Siguiente proyecto →</button>
+        </div>
+      </div>
+    </dialog>
   </body>
 </html>

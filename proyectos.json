@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Huellitas Medellín",
+    "lines": ["Huellitas", "Medellín"],
+    "type": "Membresías veterinarias",
+    "image": "assets/huellitas.jpg",
+    "url": "https://membresias.huellitasmedellin.com/",
+    "title": "El cuidado de una mascota, en un solo lugar.",
+    "desc": "¿Dónde consulto los servicios de la veterinaria? ¿Qué incluye una membresía? Reunimos esas preguntas en un recorrido que conecta la atención veterinaria con los planes y el acceso a la cuenta de cada familia.",
+    "scope": "Sitio web, catálogo de servicios y portal de membresías."
+  },
+  {
+    "name": "Sabor QBA",
+    "lines": ["Sabor", "QBA"],
+    "type": "Comercio electrónico",
+    "image": "assets/sabor-qba.jpg",
+    "url": "https://saborqba.com/",
+    "title": "De la receta a la despensa.",
+    "desc": "Elegir un sazonador es más fácil cuando ya sabés qué vas a cocinar. La tienda de Sabor QBA presenta los productos junto a las recetas para descubrir cómo usarlos y llevarlos a casa.",
+    "scope": "Tienda en línea, catálogo de sazonadores y recetario."
+  },
+  {
+    "name": "Juan Esteban Valencia Rey",
+    "lines": ["Juan Esteban", "Valencia Rey"],
+    "type": "Psicología",
+    "image": "assets/juan-esteban.jpg",
+    "url": "https://juanestebanvalenciarey.com/",
+    "title": "Un primer paso para empezar a hablar.",
+    "desc": "Antes de escribirle a un psicólogo, uno quiere saber cómo trabaja. Organizamos el sitio de Juan Esteban alrededor de su enfoque terapéutico, los tipos de acompañamiento y una forma directa de contactarlo.",
+    "scope": "Sitio profesional, presentación de servicios y contacto."
+  }
+]
