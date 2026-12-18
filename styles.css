@@ -205,10 +205,6 @@ h1,
 .runner {
   transform: rotate(5deg);
 }
-.print {
-  mix-blend-mode: multiply;
-  filter: contrast(1.1);
-}
 .end {
   border-top: 2px solid;
   gap: 1em;
