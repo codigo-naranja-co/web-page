@@ -113,7 +113,15 @@ function soundActive() {
 }
 function syncSound() {
   const on = soundActive();
-  sw.setAttribute("aria-pressed", String(on));
+  // Si el navegador espera un gesto, el botón reproduce en lugar de cambiar la preferencia.
+  if (wantsSound && !on) {
+    sw.removeAttribute("aria-pressed");
+    sw.title = "Sonido habilitado. Toca para escuchar la portada";
+    sw.setAttribute("aria-label", sw.title);
+    return;
+  }
+  sw.setAttribute("aria-pressed", String(wantsSound));
+  sw.setAttribute("aria-label", "Sonido de portada");
   sw.title = on ? "Silenciar portada" : "Activar sonido y repetir portada";
   if (!on || pendingIntro === null) return;
   const elapsed = (performance.now() - pendingIntro) / 1000;
@@ -185,6 +193,12 @@ sw.onclick = () => {
     startSound(rm.matches);
   }
 };
+// Un toque de navegación puede desbloquear el audio, sin disparar golpes fuera de tiempo.
+document.addEventListener("click", (event) => {
+  if (!event.isTrusted || !wantsSound || soundActive() || event.target.closest(".soundbar")) return;
+  pendingIntro = null;
+  startSound(false);
+});
 document.addEventListener("visibilitychange", () => {
   if (document.hidden) quiet();
 });

@@ -20,8 +20,8 @@
     <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
     <link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/anton.woff2" />
     <link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/bricolage.woff2" />
-    <link rel="stylesheet" href="styles.css?v=estampa-2" />
-    <script type="module" src="script.js?v=estampa-2"></script>
+    <link rel="stylesheet" href="styles.css?v=estampa-3" />
+    <script type="module" src="script.js?v=estampa-3"></script>
   </head>
   <body>
     <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -30,7 +30,7 @@
         ><img src="assets/logo.svg" width="425" height="204" alt="Código Naranja"
       /></a>
       <div class="soundbar">
-        <button id="sound" aria-label="Sonido de portada" aria-pressed="false">
+        <button id="sound" aria-label="Sonido de portada">
           <svg
             viewBox="0 0 24 24"
             aria-hidden="true"
@@ -42,6 +42,7 @@
           >
             <path d="M2 9h4l6-5v16l-6-5H2Z" />
             <path class="mute" d="M16 9l6 6m0-6-6 6" />
+            <path class="pending" d="M16 7l7 5-7 5Z" fill="currentColor" stroke="none" />
             <path class="on" d="M16 8q4 4 0 8m3-11q7 7 0 14" /></svg
           ><span>Sonido</span></button
         ><button

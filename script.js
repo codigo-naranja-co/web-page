@@ -1,5 +1,5 @@
 import { initArchive } from "./archivo.js";
-import { printDemo, shutter } from "./movimiento.js";
+import { printDemo, shutter } from "./movimiento.js?v=estampa-3";
 const $ = (q) => document.querySelector(q),
   all = (q) => [...document.querySelectorAll(q)],
   dialog = $("dialog");

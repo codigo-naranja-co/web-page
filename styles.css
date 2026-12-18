@@ -1557,12 +1557,10 @@ body footer .loud {
   width: 19px;
   height: 19px;
 }
-#sound[aria-pressed="true"] .mute,
-#sound[aria-pressed="false"] .on {
+#sound:not([aria-pressed="false"]) .mute,
+#sound:not([aria-pressed="true"]) .on,
+#sound[aria-pressed] .pending {
   display: none;
-}
-#sound[aria-pressed="true"] .on {
-  display: block;
 }
 #replay span {
   display: none;
