@@ -137,9 +137,36 @@ nav {
   color: var(--ink);
 }
 .arr {
-  font: 1.4em/1 Arial;
   display: inline-block;
+  width: 1.12em;
+  height: 1.12em;
   vertical-align: middle;
+  flex: none;
+}
+.arr.down-right {
+  rotate: 45deg;
+}
+.arr.up-right {
+  rotate: -45deg;
+}
+.arr.up {
+  rotate: -90deg;
+}
+.arr.left {
+  rotate: 180deg;
+}
+.arr.clockwise {
+  scale: -1 1;
+}
+nav .arr {
+  display: none;
+}
+.arrows .arr,
+.printer .arr {
+  display: block;
+  width: 0.9em;
+  height: 0.9em;
+  margin: auto;
 }
 .menu {
   display: none;
@@ -649,16 +676,19 @@ html:has(dialog[open]) {
     padding: 1em var(--pad) 2em;
   }
   nav a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
     width: 100%;
     padding: 0.34em 0;
     border-bottom: 1px solid #ffffff4a;
     font: 400 11vw Anton;
     text-transform: uppercase;
   }
-  nav a:after {
-    content: "↘";
-    float: right;
-    font: 1em Arial;
+  nav .arr {
+    display: block;
+    width: 0.74em;
+    height: 0.74em;
   }
   .contact {
     margin-left: auto;

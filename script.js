@@ -158,13 +158,14 @@ function renderStep() {
     "El repartidor consulta los datos de entrega. Quien compró puede ver el nuevo estado desde la app.",
     "El repartidor confirma la entrega. El pedido queda guardado en el historial de compras.",
   ][step];
-  $("#advance").textContent = [
-    "Simular pedido →",
-    "Ver preparación →",
-    "Ver despacho →",
-    "Ver entrega →",
-    "Volver a empezar ↺",
+  $("#advance span").textContent = [
+    "Simular pedido",
+    "Ver preparación",
+    "Ver despacho",
+    "Ver entrega",
+    "Volver a empezar",
   ][step];
+  $("#advance use").setAttribute("href", step === 4 ? "#repeat-arrow" : "#arrow");
   all(".trail li").forEach((el, i) => el.classList.toggle("on", i < step));
 }
 $("#test").onclick = () => {

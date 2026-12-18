@@ -20,10 +20,18 @@
     <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
     <link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/anton.woff2" />
     <link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/bricolage.woff2" />
-    <link rel="stylesheet" href="styles.css?v=estampa-3" />
-    <script type="module" src="script.js?v=estampa-3"></script>
+    <link rel="stylesheet" href="styles.css?v=estampa-4" />
+    <script type="module" src="script.js?v=estampa-4"></script>
   </head>
   <body>
+    <svg width="0" height="0" aria-hidden="true" style="position: absolute">
+      <symbol id="arrow" viewBox="0 0 24 24">
+        <path d="M1 12h21m-6-6q2 5 6 6-4 1-6 6" fill="none" stroke="currentColor" stroke-width="1.65" />
+      </symbol>
+      <symbol id="repeat-arrow" viewBox="0 0 24 24">
+        <path d="M3 11a9 9 0 1 1 2 7M3 3v8h8" fill="none" stroke="currentColor" stroke-width="2.3" />
+      </symbol>
+    </svg>
     <a class="skip" href="#contenido">Saltar al contenido</a>
     <header>
       <a class="brand" href="#inicio" aria-label="Código Naranja, inicio"
@@ -50,22 +58,22 @@
           title="Repetir animación de esta sección (R)"
           aria-label="Repetir animación de esta sección"
         >
-          <svg
-            width="18"
-            height="18"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2.3"
-          >
-            <path d="M3 11a9 9 0 1 1 2 7M3 3v8h8" /></svg
+          <svg width="18" height="18" aria-hidden="true"><use href="#repeat-arrow" /></svg
           ><span>Repetir</span>
         </button>
       </div>
       <nav id="nav" aria-label="Secciones">
-        <a href="#producto">Producto</a><a href="#estudio">Estudio</a><a href="#archivo">Archivo</a>
+        <a href="#producto"
+          >Producto<svg aria-hidden="true" class="arr down-right"><use href="#arrow" /></svg></a
+        ><a href="#estudio"
+          >Estudio<svg aria-hidden="true" class="arr down-right"><use href="#arrow" /></svg></a
+        ><a href="#archivo"
+          >Archivo<svg aria-hidden="true" class="arr down-right"><use href="#arrow" /></svg
+        ></a>
       </nav>
-      <a class="contact" href="#contacto">Hablemos <span class="arr">↘</span></a>
+      <a class="contact" href="#contacto"
+        >Hablemos <svg aria-hidden="true" class="arr down-right"><use href="#arrow" /></svg
+      ></a>
       <button class="menu" aria-label="Menú" aria-expanded="false" aria-controls="nav">Menú</button>
     </header>
     <main id="contenido">
@@ -95,7 +103,10 @@
         </div>
         <div class="end">
           <p>Hacemos productos digitales propios.<br />Desde Medellín, Colombia.</p>
-          <a href="#producto">Conocé nuestro producto <span class="arr">↘</span></a>
+          <a href="#producto"
+            >Conocé nuestro producto
+            <svg aria-hidden="true" class="arr down-right"><use href="#arrow" /></svg
+          ></a>
         </div>
       </section>
       <section id="producto">
@@ -115,10 +126,11 @@
             </div>
             <p id="explain" aria-live="polite"></p>
             <div class="actions">
-              <button class="block" id="test">Probar la demo <span class="arr">→</span></button
+              <button class="block" id="test">
+                Probar la demo <svg aria-hidden="true" class="arr"><use href="#arrow" /></svg></button
               ><a href="https://panel-b2b.codigonaranja.co/login" target="_blank" rel="noopener"
-                >Entrar al panel <span class="arr">↗</span></a
-              >
+                >Entrar al panel <svg aria-hidden="true" class="arr up-right"><use href="#arrow" /></svg
+              ></a>
             </div>
           </div>
           <div class="stage">
@@ -128,7 +140,10 @@
                 aria-label="Volver a imprimir el pedido de ejemplo"
                 title="Volver a imprimir"
               >
-                <span>CN</span><i></i><i></i><i></i><b>↻</b>
+                <span>CN</span><i></i><i></i><i></i
+                ><b
+                  ><svg aria-hidden="true" class="arr clockwise"><use href="#repeat-arrow" /></svg
+                ></b>
               </button>
               <div class="tray">
                 <div class="slip">
@@ -255,14 +270,19 @@
           <div class="intro" aria-live="polite">
             <div id="kind"></div>
             <h2></h2>
-            <button class="visit">Explorar proyecto <span class="arr">↗</span></button>
+            <button class="visit">
+              Explorar proyecto <svg aria-hidden="true" class="arr up-right"><use href="#arrow" /></svg>
+            </button>
           </div>
         </div>
         <div class="links" hidden>
           <div class="index"></div>
           <div class="arrows">
-            <button aria-label="Proyecto anterior">←</button
-            ><button aria-label="Proyecto siguiente">→</button>
+            <button aria-label="Proyecto anterior">
+              <svg aria-hidden="true" class="arr left"><use href="#arrow" /></svg></button
+            ><button aria-label="Proyecto siguiente">
+              <svg aria-hidden="true" class="arr"><use href="#arrow" /></svg>
+            </button>
           </div>
         </div>
       </section>
@@ -279,13 +299,14 @@
           </p>
           <div class="actions">
             <a href="mailto:digital@codigonaranja.co"
-              >digital@codigonaranja.co <span class="arr">↗</span></a
+              >digital@codigonaranja.co
+              <svg aria-hidden="true" class="arr up-right"><use href="#arrow" /></svg></a
             ><a
               href="https://wa.me/573136160936?text=Hola%2C%20me%20interesa%20conocer%20la%20app%20de%20pedidos."
               target="_blank"
               rel="noopener"
-              >WhatsApp <span class="arr">↗</span></a
-            >
+              >WhatsApp <svg aria-hidden="true" class="arr up-right"><use href="#arrow" /></svg
+            ></a>
           </div>
         </div>
         <div class="finalart">
@@ -308,7 +329,9 @@
       </div>
       <div class="end">
         <span>© <span id="year"></span> Código Naranja SAS</span
-        ><a href="#inicio">Volver arriba <span class="arr">↑</span></a>
+        ><a href="#inicio"
+          >Volver arriba <svg aria-hidden="true" class="arr up"><use href="#arrow" /></svg
+        ></a>
       </div>
     </footer>
     <dialog aria-labelledby="dialogTitle">
@@ -332,7 +355,9 @@
           </ul>
         </div>
         <div class="total flex">Total <span id="sum" aria-live="polite"></span></div>
-        <button class="block" id="advance"></button>
+        <button class="block" id="advance">
+          <span></span><svg aria-hidden="true" class="arr"><use href="#arrow" /></svg>
+        </button>
         <p class="notice">
           Esta demo ilustra el recorrido de un pedido. No envía datos, genera cobros ni crea pedidos
           reales.
@@ -347,8 +372,10 @@
           <strong id="scopeLabel">Qué hicimos</strong>
           <p id="scope"></p>
           <a class="block" id="live" rel="noopener" target="_blank"
-            >Visitar sitio <span class="arr">↗</span></a
-          ><button class="txt" id="nextProject">Siguiente proyecto →</button>
+            >Visitar sitio <svg aria-hidden="true" class="arr up-right"><use href="#arrow" /></svg></a
+          ><button class="txt" id="nextProject">
+            Siguiente proyecto <svg aria-hidden="true" class="arr"><use href="#arrow" /></svg>
+          </button>
         </div>
       </div>
     </dialog>
