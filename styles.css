@@ -15,8 +15,9 @@
 }
 html {
   --paper: #f7f4eb;
-  --pad: 6vw;
-  --bar: clamp(80px, 10.8svh, 114px);
+  --gutter: 6vw;
+  --pad: max(var(--gutter), env(safe-area-inset-left, 0px), env(safe-area-inset-right, 0px));
+  --bar: calc(clamp(80px, 10.8svh, 114px) + env(safe-area-inset-top, 0px));
   --ink: #171710;
   scroll-padding-top: var(--bar);
   --orange: #ff572e;
@@ -88,11 +89,13 @@ nav,
   justify-content: space-between;
 }
 header {
+  --header-color: var(--orange);
   height: var(--bar);
   position: sticky;
-  padding: 0 var(--pad);
+  top: 0;
+  padding: env(safe-area-inset-top, 0px) var(--pad) 0;
   z-index: 10;
-  background: var(--orange);
+  background: var(--header-color);
   font-weight: 690;
   font-size: clamp(15px, 1.23vw, 23px);
   letter-spacing: -0.035em;
@@ -211,6 +214,7 @@ h1,
 #inicio,
 footer {
   background: var(--orange);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
 }
 .grid {
   flex: 1;
@@ -448,7 +452,8 @@ footer .actions a:hover {
 dialog {
   color: var(--ink);
   background: var(--paper);
-  padding: 0;
+  padding: env(safe-area-inset-top, 0px) env(safe-area-inset-right, 0px)
+    env(safe-area-inset-bottom, 0px) env(safe-area-inset-left, 0px);
   border: none;
   width: min(620px, 96vw);
   max-width: 100%;
@@ -784,7 +789,7 @@ header:after {
   height: 1px;
 }
 header.scrolled {
-  background: var(--paper);
+  --header-color: var(--paper);
   color: var(--ink);
 }
 header.scrolled:after {
@@ -1122,8 +1127,8 @@ footer .end {
 }
 @media (max-width: 750px) {
   html {
-    --bar: 70px;
-    --pad: 5.7vw;
+    --bar: calc(70px + env(safe-area-inset-top, 0px));
+    --gutter: 5.7vw;
   }
   .brand,
   .brand img,
@@ -1300,9 +1305,6 @@ footer .end {
   .n {
     overflow: visible;
   }
-}
-header {
-  top: 0px;
 }
 #inicio {
   min-height: calc(100svh - var(--bar));

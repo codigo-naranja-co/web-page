@@ -23,8 +23,15 @@ document.addEventListener("click", (e) => {
   if (!e.target.closest(".menu")) menu(false);
 });
 const sections = all("section,footer");
+const header = $("header");
+const theme = $('meta[name="theme-color"]');
 function mark() {
-  $("header").classList.toggle("scrolled", scrollY > 22);
+  const scrolled = scrollY > 22;
+  if (scrolled !== header.classList.contains("scrolled")) {
+    header.classList.toggle("scrolled", scrolled);
+    // Leer el color final de la paleta sin muestrear la transición del encabezado.
+    theme.content = getComputedStyle(header).getPropertyValue("--header-color").trim();
+  }
   let active = sections
     .filter((el) => !el.hidden && el.getBoundingClientRect().top < innerHeight * 0.4)
     .pop();
@@ -34,6 +41,7 @@ function mark() {
   });
 }
 addEventListener("scroll", mark, { passive: true });
+addEventListener("pageshow", mark);
 mark();
 const timezone = new Intl.DateTimeFormat("es-CO", {
   timeZone: "America/Bogota",
